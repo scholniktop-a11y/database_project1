@@ -13,11 +13,11 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: Setup tests deps
         run: |
-          pip install pytest pandas
+          pip install pytest "pandas<3.0"
 
       - name: Run tests
         run: |
